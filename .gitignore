@@ -1,0 +1,22 @@
+
+# Environment variables and secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+
+# Uploaded documents
+data/uploads/
+
+# FAISS database
+vector_store/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Editor and operating system
+.vscode/
+.DS_Store
